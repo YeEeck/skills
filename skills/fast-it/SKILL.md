@@ -24,6 +24,14 @@ Prefer reversible changes and small diffs. Avoid unrelated refactors, dependency
 
 Treat every iteration as a complete deliverable for the chosen happy path, while accepting that the overall design may still change. Deliberately leave out-of-scope paths and later hardening incomplete when that makes the first useful interaction happen sooner. Improve the result after someone has seen or used it instead of trying to settle every detail before the first handoff.
 
+## Git isolation
+
+Before the first code change for a new prototype, ask the user whether to create a dedicated Git branch for it. Keep the question brief and let the user choose. If the user agrees, create a descriptive branch following the repository's naming convention and do the prototype work there. If the user declines, continue on the current branch. Do not turn this into a broader branching or Git workflow discussion.
+## After an accepted prototype
+
+When the completed happy path has been integrated into the existing system and accepted for continued use, leave a concise TODO in the repository if the implementation is knowingly missing later design or hardening. Record only what was implemented and that this part has not gone through full design. Follow the repository's existing TODO convention, or place the note next to the relevant integration point.
+
+Do not add architecture options, a future-work plan, a test or documentation checklist, or other design detail to this TODO. Do not create it during the initial prototype work just because the prototype is intentionally narrow. Add it only after the prototype is integrated and accepted, and only when the deferred design work is real.
 ## Communication
 
 Before implementation, clarify enough to avoid building the wrong prototype. Establish the purpose, the chosen feature or module slice, what the happy path must accomplish, and what observation or interaction will count as useful feedback. Keep the clarification focused and proportional. Do not turn it into a complete requirements or architecture exercise.

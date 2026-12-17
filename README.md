@@ -30,4 +30,4 @@ npx skills remove fast-it   # uninstall
 
 | Skill | What it does |
 | --- | --- |
-| [`fast-it`](skills/fast-it/SKILL.md) | 先澄清目标与反馈标准，再快速构建完整的 happy path 原型，让人尽快看到效果并基于实际使用继续迭代，暂缓 happy path 之外的完善工作。 |
+| [`fast-it`](skills/fast-it/SKILL.md) | 先澄清目标与反馈标准，并由用户决定是否为新原型创建 Git 分支，再快速构建完整的 happy path 原型，让人尽快看到效果并基于实际使用继续迭代。原型集成并认可后，如确有延后设计，才在仓库留下极简 TODO。 |
