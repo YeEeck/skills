@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fast IT"
+  short_description: "Rapid complete-path development handoff"
+  default_prompt: "Use fast-it mode to clarify the goal, implement a narrow happy path end to end, hand it off quickly for real use and feedback, and defer nonessential hardening and out-of-scope paths."
+policy:
+  allow_implicit_invocation: false
